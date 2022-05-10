@@ -1,11 +1,11 @@
-### F0: User Auth
- - As a user, I can sign up, log in, and log out to access the site.
- - Acceptance Criteria:
+## F0: User Auth
+As a user, I can sign up, log in, and log out to access the site.
+Acceptance Criteria:
  - 
  - 
  - 
 
-### F1: Events
+## F1: Events
 As a logged-in user, I can view event listings to find my next adventure.
 Acceptance Criteria:
  - 
@@ -29,8 +29,8 @@ Acceptance Criteria:
  - 
  - 
  - 
-### F2: Tickets
+## F2: Tickets
 
-### F3: Categories
+## F3: Categories
 
-### F4: Bookmarks
+## F4: Bookmarks
