@@ -1,4 +1,4 @@
-## F0: User Auth
+# F0: User Auth
 As a user, I can sign up, log in, and log out to access the site.
 Acceptance Criteria:
  - 
