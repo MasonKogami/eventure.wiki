@@ -1,13 +1,11 @@
 ## F0: User Auth
-- C:
-- R: 
+- C: As a new user, I can signup to join Eventure to find my next adventure.
 
 ## F1: Events
 - C: As a logged-in user, I can create an event to host an event.
 - R: As a logged-in user, I can view event listings to find my next adventure.
 - As a logged-in user, I can update my own event when the information needs correction.
 - As a logged-in user, I can remove an event if the event is cancelled.
-
 
 ## F2: Tickets
 - C: As a logged-in user, I can add a ticket to my account when I want to attend an event.
