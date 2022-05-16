@@ -9,8 +9,8 @@
 
 ## F2: Tickets
 - C: As a logged-in user, I can add a ticket to my account when I want to attend an event.
-- R: As a logged-in user, I can view my tickets to be able to
-- U: As a logged-in user, I can update the amount of tickets I need for so that I can bring every person I want to the event.
+- R: As a logged-in user, I can view my tickets to be able to make sure I have obtained my tickets.
+- U: As a logged-in user, I can update the amount of tickets I need so that I can bring every person I want to the event.
 - D: As a logged-in user, I can remove tickets in the event that I no longer want to attend an event.
 
 ## F3: Categories
