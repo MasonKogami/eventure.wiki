@@ -22,10 +22,10 @@
 - Logged-in users can view categories of events.
 - Logged-in users can update their event to not be categorized.
 
-### F4: Bookmark Events
-- Logged-in users can view their bookmarked events.
-- Logged-in users can add an event to their bookmarks.
-- Logged-in users can remove an event from their bookmarks.
+### F4: Likes
+- Logged-in users can view their liked events.
+- Logged-in users can like an event.
+- Logged-in users can remove a like.
 
 ### Bonus
 #### F5: Google Maps Integration
