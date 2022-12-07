@@ -18,7 +18,7 @@
 - Logged-in users can remove tickets they no longer want/need.
 
 ### F3: Categories
-- Logged-in users can add a categorize an event they created.
+- Logged-in users can add and categorize an event they created.
 - Logged-in users can view categories of events.
 - Logged-in users can update their event to not be categorized.
 
